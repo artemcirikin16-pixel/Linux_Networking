@@ -640,7 +640,7 @@ host, hardware ethernet, fixed-address: жёсткая привязка адре
 
 `sudo vim etc/firewall.sh`
 
-![firewall](images/firewallr2.2.2.png)
+![firewall](images/firewall2.2.2.png)
 
 - Запускаем командой `sudo bash /etc/firewall.sh`
 
